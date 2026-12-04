@@ -52,7 +52,7 @@ async function mostrarVistaCurso() {
 function mostrarVistaHome() {
     // Restaurar el video del home al regresar
     const iframeHome = document.getElementById('home-video');
-    if (iframeHome) iframeHome.src = "https://www.youtube.com/embed/-pKuou81xsU";
+    if (iframeHome) iframeHome.src = "https://www.youtube.com/embed/2qvQquktbjw";
 
     document.getElementById('view-curso').style.display = 'none';
     document.getElementById('view-home').style.display = 'flex';
@@ -246,7 +246,7 @@ function seleccionarLeccion(nivel, leccionNum, nombre) {
         } else if (leccionNum === 9) {
             urlVideo = "https://www.youtube.com/embed/dq7C6WJcUYs"; // Nivel 3 - Lección 9: Edición por Adición y Extensión
         } else if (leccionNum === 10) {
-            urlVideo = "https://www.youtube.com/embed/T5kW7mMtca0"; // Nivel 3 - Lección 10: Usando Surge / Netlify para subir Proyectos
+            urlVideo = "https://www.youtube.com/embed/BMJ09fNU9rE"; // Nivel 3 - Lección 10: Usando Surge / Netlify para subir Proyectos
         }
     } else if (nivel === 4) {
         if (leccionNum === 1) {
