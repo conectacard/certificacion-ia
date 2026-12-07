@@ -52,7 +52,7 @@ async function mostrarVistaCurso() {
 function mostrarVistaHome() {
     // Restaurar el video del home al regresar
     const iframeHome = document.getElementById('home-video');
-    if (iframeHome) iframeHome.src = "https://www.youtube.com/embed/2qvQquktbjw";
+    if (iframeHome) iframeHome.src = "https://player.vimeo.com/video/1253303816?title=0&byline=0&portrait=0";
 
     document.getElementById('view-curso').style.display = 'none';
     document.getElementById('view-home').style.display = 'flex';
