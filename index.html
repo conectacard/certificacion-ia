@@ -27,10 +27,13 @@
                     <span style="font-size: 9px; color: #94a3b8; margin-top: 2px; letter-spacing: 0.2px;">Producido por ALT-PRO</span>
                 </div>
 
-                <h1 style="margin: 0; font-size: 18px; color: #f8fafc; font-weight: 700; line-height: 1.2;">
-                    Prepárate para la
-                    <span style="display: inline-block; font-size: 21px; font-weight: 800; color: #38bdf8; border-bottom: 2px solid #38bdf8; padding-bottom: 1px; text-shadow: 0 0 18px rgba(56, 189, 248, 0.35);">
-                        Certificación Elements of AI (Universidad de Helsinki)
+                <h1 style="margin: 0; font-size: 16px; color: #f8fafc; font-weight: 700; line-height: 1.3;">
+                    Certificación en Inteligencia Artificial
+                    <span style="display: inline-block; font-size: 18px; font-weight: 800; color: #38bdf8; border-bottom: 2px solid #38bdf8; padding-bottom: 1px; text-shadow: 0 0 18px rgba(56, 189, 248, 0.35);">
+                        No solo aprendas IA... ¡úsala para crear!
+                    </span>
+                    <span style="display: block; font-size: 13px; font-weight: 500; color: #cbd5e1; margin-top: 3px;">
+                        Apps, sitios web, juegos, proyectos digitales y más...
                     </span>
                 </h1>
             </div>
@@ -56,7 +59,7 @@
                     🎓 Con este curso también puedes acceder a certificaciones AI gratuitas:
                 </div>
                 <div style="font-size: 11px; color: #134e4a; line-height: 1.3;">
-                    <strong>Elements of AI</strong> (Universidad de Helsinki) · <strong>IBM SkillsBuild</strong> · <strong>Cisco Networking Academy</strong> · <strong>Kaggle Learn</strong>
+                    <strong>IBM SkillsBuild</strong> · <strong>Cisco Networking Academy</strong> · <strong>Kaggle Learn</strong>
                 </div>
             </div>
         </div>
@@ -68,7 +71,7 @@
             </div>
 
             <!-- Texto único de propuesta debajo del video -->
-            <p class="wef-text" style="color: #e2e8f0; margin: 8px 0; font-size: 13.5px;">Crea apps, sitios web, juegos y proyectos con IA en 20 semanas, con preparación hacia <strong>Elements of AI</strong>.</p>
+            <p class="wef-text" style="color: #f8fafc; margin: 10px 0; font-size: 17px; font-weight: 600;">Preparación para la certificación <strong>Elements of AI</strong> (Universidad de Helsinki).</p>
 
             <!-- Botones de Interacción Estratégica + Panel de Costo / Beca -->
             <div class="dashboard-grid" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: stretch;">
@@ -80,11 +83,11 @@
                 <!-- Fila con Registro de Alumnos a la izquierda y Panel/Botón de Costo y Beca a la derecha -->
                 <a href="registro.html" class="btn-app" style="background-color: #2b7a78; color: white; text-align: center; text-decoration: none; display: flex; align-items: center; justify-content: center;">📝 Registro de Alumnos</a>
 
-                <a href="https://wa.me/5214491472336?text=Hola%2C%20me%20interesa%20aprovechar%20la%20Beca%20de%20Certificaci%C3%B3n%20de%20%24990%20MXN%20(%2449.90%20USD)%20para%20la%20Certificaci%C3%B3n%20IA%20y%20consultar%20opciones%20de%20pago." target="_blank" rel="noopener noreferrer" style="background: rgba(255, 255, 255, 0.96); color: #0f172a; border: 2px solid #0ea5e9; border-radius: 8px; padding: 6px 10px; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 1.2;">
-                    <span style="font-size: 10px; font-weight: 800; color: #0369a1; text-transform: uppercase;">Beca de Certificación · Consultar opciones de pago</span>
-                    <span style="font-size: 14.5px; font-weight: 800; color: #0f766e;">$990 MXN <span style="font-size: 11.5px; font-weight: 700;">($49.90 USD)</span></span>
-                    <span style="font-size: 10.5px; color: #64748b; text-decoration: line-through;">Normal: $1,200 MXN ($64 USD)</span>
-                </a>
+                <button type="button" onclick="abrirModal('modal-pagos')" style="background-color: #D4AF37; color: #0f172a; border: 2px solid #B89628; border-radius: 8px; padding: 6px 10px; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 1.2; width: 100%; font-family: inherit;">
+                    <span style="font-size: 10px; font-weight: 800; color: #1c1917; text-transform: uppercase;">🏅 Beca de Certificación · Ver planes de pago</span>
+                    <span style="font-size: 15px; font-weight: 900; color: #000000;">$990 MXN <span style="font-size: 11.5px; font-weight: 800; color: #1f2937;">($49.90 USD)</span></span>
+                    <span style="font-size: 10.5px; color: #292524; text-decoration: line-through;">Normal: $1,200 MXN ($64 USD)</span>
+                </button>
 
                 <!-- Botón de acceso directo a las 40 lecciones bien visible en la base -->
                 <button class="btn-app btn-curso" onclick="mostrarVistaCurso()" style="grid-column: span 2;">💻 Ingresar al Curso (40 Lecciones)</button>
@@ -267,8 +270,36 @@
             }
         }
 
-        cargarTransparenciaLicencias();
+      cargarTransparenciaLicencias();
     </script>
     <script src="script.js"></script>
+
+<!-- Modal: Planes de Pago y Convenios Escolares -->
+<div id="modal-pagos" class="modal" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.8); z-index: 9999; align-items: center; justify-content: center; padding: 16px;">
+    <div style="background: #ffffff; color: #0f172a; max-width: 460px; width: 100%; border-radius: 12px; padding: 20px; position: relative; box-shadow: 0 20px 40px rgba(0,0,0,0.35); font-family: inherit;">
+        <button type="button" onclick="document.getElementById('modal-pagos').style.display='none'" style="position: absolute; top: 10px; right: 12px; background: none; border: none; font-size: 22px; color: #64748b; cursor: pointer; font-weight: 700;">&times;</button>
+
+        <h3 style="margin: 0 0 12px; font-size: 18px; color: #0f172a; font-weight: 800;">🏅 Opciones de Pago · Beca de Certificación</h3>
+
+        <!-- Bloque 1: Inscripción Individual -->
+        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 12px; margin-bottom: 12px;">
+            <div style="font-size: 13px; font-weight: 800; color: #0f766e; margin-bottom: 6px; text-transform: uppercase;">Inscripción Individual (Padres y Alumnos)</div>
+            <p style="margin: 0 0 8px; font-size: 13px; color: #334155;">Costo total con beca: <strong>$990 MXN ($49.90 USD)</strong> <span style="color: #64748b; text-decoration: line-through;">Normal: $1,200 MXN</span></p>
+            <ul style="margin: 0; padding-left: 18px; font-size: 13px; color: #1e293b; line-height: 1.55;">
+                <li><strong>1 solo pago:</strong> $990 MXN ($49.90 USD)</li>
+                <li><strong>2 pagos fijos:</strong> $495 MXN cada uno ($24.95 USD)</li>
+                <li><strong>3 pagos fijos:</strong> $330 MXN cada uno ($16.63 USD)</li>
+            </ul>
+        </div>
+
+        <!-- Bloque 2: Escuelas y Grupos -->
+        <div style="background: #fefce8; border: 1px solid #eab308; border-radius: 8px; padding: 12px;">
+            <div style="font-size: 13px; font-weight: 800; color: #854d0e; margin-bottom: 4px; text-transform: uppercase;">Escuelas y Grupos (Directores y Docentes)</div>
+            <p style="margin: 0; font-size: 12.5px; color: #422006; line-height: 1.45;">
+                Los calendarios y acuerdos de pago para instituciones se definen directamente con la escuela. Para solicitar información o convenio escolar, envíanos un mensaje usando el <strong>botón de WhatsApp en la parte superior</strong> de la página.
+            </p>
+        </div>
+    </div>
+</div>
 </body>
 </html>
